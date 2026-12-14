@@ -60,7 +60,7 @@ export default function Header() {
               <Phone className="h-6 w-6" />
           </div>
           <div>
-              <p>+44 07706 424469</p>
+              <p>07348 812217</p>
           </div>
         </div>
         <div className="flex items-center gap-2">

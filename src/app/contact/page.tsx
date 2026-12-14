@@ -88,7 +88,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                     <h3 className="font-semibold text-primary">Call Us</h3>
-                    <p className="text-muted-foreground">07706 424469</p>
+                    <p className="text-muted-foreground">07348 812217</p>
                 </div>
              </div>
              <h2 className="text-2xl text-primary font-headline font-bold">Social Media</h2>
